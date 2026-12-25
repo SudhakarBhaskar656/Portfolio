@@ -1,30 +1,53 @@
-# Portfolio Website
+# Sudhakar Bhaskar — Portfolio
 
-This is a portfolio website built with Next.js and Tailwind CSS. It showcases your skills, projects, and achievements in an elegant and responsive design.
+Personal portfolio website for **Sudhakar Bhaskar** (Software Engineer & Backend Developer), built with Next.js (App Router), React, and Tailwind CSS.
 
-## Installation
+## Features
 
-1. Clone the repository: `git clone https://github.com/judygab/nextjs-portfolio.git`
-2. Navigate to the project directory: `cd portfolio-website`
-3. Install the dependencies: `npm install`
+- **Hero & Achievements**: Animated introduction and key metrics (`HeroSection`, `AchievementsSection`).
+- **Skills & DevOps Showcase**: Interactive skills ticker and DevOps tooling/workflow showcase (`SkillsTicker`, `DevOpsShowcase`).
+- **About & Projects**: Background overview and filterable project gallery (`AboutSection`, `ProjectsSection`).
+- **Contact Form**: Email delivery powered by [Resend](https://resend.com/) via `/api/send` (`EmailSection`).
 
-## Usage
+## Tech Stack
 
-1. Start the development server: `npm run dev`
-2. Open your browser and visit `http://localhost:3000` to view the website.
+- **Framework**: Next.js 13 (App Router) & React 18
+- **Styling**: Tailwind CSS
+- **Animations & UI**: Framer Motion, Heroicons, `react-type-animation`, `react-animated-numbers`
+- **Email API**: Resend
 
-## Dependencies
+## Getting Started
 
-The following dependencies are required for this project:
+1. **Clone the repository**:
+   ```bash
+   git clone https://github.com/SudhakarBhaskar656/Portfolio.git
+   cd Portfolio
+   ```
 
-- Next.js: A React framework for server-side rendering and static site generation.
-- Tailwind CSS: A highly customizable CSS framework.
-- React: A JavaScript library for building user interfaces.
-- React Icons: A collection of popular icons for React projects.
-- TypeScript: A typed superset of JavaScript that compiles to plain JavaScript.
-- Resend: Resend is the email API for developers.
+2. **Install dependencies**:
+   ```bash
+   npm install
+   ```
+
+3. **Configure environment variables**:
+   Create a `.env` file in the root directory and add your Resend API key (required for `/api/send`):
+   ```env
+   RESEND_API_KEY=your_resend_api_key
+   ```
+
+4. **Run the development server**:
+   ```bash
+   npm run dev
+   ```
+   Open [http://localhost:3000](http://localhost:3000) in your browser.
+
+## Scripts
+
+- `npm run dev` — Start development server
+- `npm run build` — Create production build
+- `npm run start` — Start production server
+- `npm run lint` — Run ESLint
 
 ## License
 
-This project is licensed under the [MIT License](https://opensource.org/licenses/MIT). Feel free to use, modify, and distribute the code as per the terms of the license.
-
+This project is licensed under the [MIT License](LICENSE).
