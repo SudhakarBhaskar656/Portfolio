@@ -37,7 +37,7 @@ const HeroSection = () => {
             </span>
             <br></br>
             <TypeAnimation
-              sequence={["Sudhakar Bhaskar", 1800, "Software Engineer", 1800, "Build Engineer", 1800]}
+              sequence={[ "Software Engineer", 1800, "Build Engineer", 1800]}
               wrapper="span"
               speed={50}
               repeat={Infinity}
